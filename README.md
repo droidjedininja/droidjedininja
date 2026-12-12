@@ -9,4 +9,4 @@ droidjedininja/droidjedininja is a ✨ special ✨ repository because its `READM
 You can click the Preview link to take a look at your changes.
 --->
 
-Copyright © 2026 Freddie. All rights reserved.
+Copyright © 2026 Cyph3r. All rights reserved.
