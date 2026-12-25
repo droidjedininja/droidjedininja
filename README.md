@@ -1,3 +1,5 @@
+<img src="assets/droidjedininja-logo.png" alt="Droid Jedi Ninja logo" width="144">
+
 - 👋 Hi, I’m @droidjedininja
 - 👀 I’m interested in ... in the world of computers and technology. With a passion for all things digital, I have embarked on a journey of continuous learning through extensive home study. From the inner workings of hardware components to the intricacies of software development, my curiosity knows no bounds.
 - 🌱 I’m currently learning ... Linux , C++ , Developing and Implementing Web Applications with Visual C# and Visual Stuido.Net , Android Modding , and some Network , Web application penetration testing. 
